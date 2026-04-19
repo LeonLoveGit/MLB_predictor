@@ -1,5 +1,6 @@
 # MLB_predictor
-Systems to predict MLB games at various levels
+Systems to predict MLB games at various levels.
+ALL TIMES ARE IN BRITISH TIME
 
 
 
